@@ -62,8 +62,4 @@ Files
 
 The simulation demonstrates the complete motor control system and obstacle detection functionality.
 
-Author
-
-Nouf Alharthi
-
-Computer Engineering Student  
+  
